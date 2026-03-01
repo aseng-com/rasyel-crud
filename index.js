@@ -86,7 +86,7 @@ th { background: #f2f2f2; }
 </head>
 <body>
 
-<h2>Data Masuk Dari Telegram</h2>
+<h2>RASYEL CRUD</h2>
 
 <table>
 <thead>
